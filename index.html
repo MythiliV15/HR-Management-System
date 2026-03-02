@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HR Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>HRMS Dashboard</h1>
+    <div>
+        <label>View As: </label>
+        <select id="roleSelector" onchange="initApp()">
+            <option value="HR">HR Admin</option>
+            <option value="Employee">Employee</option>
+            <option value="Manager">Manager</option>
+        </select>
+    </div>
+</div>
+
+<section id="sec-emp">
+    <h2>Employee Directory</h2>
+    <div id="hr-add-emp" class="form-row">
+        <input type="text" id="e_id" placeholder="Emp ID">
+        <input type="text" id="e_name" placeholder="Name">
+        <input type="number" id="e_age" placeholder="Age">
+        <input type="text" id="e_mgr" placeholder="Manager Name">
+        <button onclick="addEmployee()" style="background: var(--success);">Add Employee</button>
+    </div>
+    <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Age</th><th>Manager</th></tr></thead>
+        <tbody id="empTableBody"></tbody>
+    </table>
+</section>
+
+<section id="sec-leave">
+    <h2>Leave Requests</h2>
+    <div class="form-row">
+        <input type="text" id="l_name" placeholder="Your Name">
+        <input type="text" id="l_reason" placeholder="Reason for leave">
+        <input type="date" id="l_date">
+        <button onclick="addLeave()" style="background: var(--secondary);">Send Request</button>
+    </div>
+    <div id="leaveContainer"></div>
+</section>
+
+<section id="sec-event">
+    <h2>Company Events</h2>
+    <div id="hr-add-event" class="form-row">
+        <input type="text" id="ev_title" placeholder="Event Title">
+        <input type="date" id="ev_date">
+        <input type="text" id="ev_loc" placeholder="Location">
+        <button onclick="addEvent()" style="background: var(--success);">Add Event</button>
+    </div>
+    <table>
+        <thead><tr><th>Event</th><th>Date</th><th>Location</th></tr></thead>
+        <tbody id="eventTableBody"></tbody>
+    </table>
+</section>
+
+<section id="sec-meet">
+    <h2>Meetings</h2>
+    <div class="form-row">
+        <input type="text" id="m_title" placeholder="Meeting Subject">
+        <input type="date" id="m_date">
+        <input type="time" id="m_time">
+        <input type="text" id="m_link" placeholder="Platform/Link">
+        <button onclick="addMeeting()" style="background: var(--primary);">Schedule Meeting</button>
+    </div>
+    <div id="meetingContainer"></div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

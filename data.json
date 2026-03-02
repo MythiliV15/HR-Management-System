@@ -1,0 +1,19 @@
+{
+  "users": [
+    {"id":"001","name":"mosigan","age":21,"manager":"Bala"},
+    {"id":"002","name":"Kaviya","age":20,"manager":"Bala"},
+    {"id":"003","name":"Kishore","age":20,"manager":"Banu"},
+    {"id":"004","name":"Priya","age":21,"manager":"Banu"}
+  ],
+  "events": [
+    {"id": 1, "title": "Annual Day", "date": "2026-03-15", "location": "Main Auditorium"},
+    {"id": 2, "title": "Team Outing", "date": "2026-04-10", "location": "Resort"}
+  ],
+  "leaveRequests": [
+    {"id": 101, "employeeName": "mosigan", "reason": "Fever", "date": "2026-02-20", "status": "Pending"},
+    {"id": 102, "employeeName": "Kaviya", "reason": "Personal Work", "date": "2026-03-01", "status": "Approved"}
+  ],
+  "meetings": [
+    {"id": 201, "title": "Project Review", "date": "2026-02-25", "time": "10:30 AM", "platform": "Conference Room A"}
+  ]
+}
